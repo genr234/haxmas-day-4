@@ -1,7 +1,8 @@
 {
   "name": "haxmas-day-4",
   "scripts": {
-    "dev": "bun run --hot src/index.ts"
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts"
   },
   "dependencies": {
     "@libsql/client": "^0.15.15",
@@ -11,6 +12,7 @@
   },
   "devDependencies": {
     "@types/bun": "^1.3.4",
-    "drizzle-kit": "^0.31.8"
+    "drizzle-kit": "^0.31.8",
+    "better-sqlite3": "^11.0.0"
   }
 }
